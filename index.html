@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#173f73">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; connect-src 'self' https://script.google.com https://script.googleusercontent.com; img-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'self'">
+  <title>機電品管人員題庫</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <button class="brand" data-action="home" aria-label="回首頁">
+        <span class="brand-mark">品</span>
+        <span>
+          <strong>機電品管人員題庫</strong>
+          <small>115 年機電工程・共 2,916 題</small>
+        </span>
+      </button>
+      <div class="account-area">
+        <span class="sync-state" id="syncState">本機模式</span>
+        <button class="logout-btn" id="logoutButton" type="button" hidden>登出</button>
+      </div>
+    </header>
+
+    <main id="app" aria-live="polite"></main>
+  </div>
+
+  <div class="toast" id="toast" role="status"></div>
+  <div class="confirm-overlay" id="exitConfirm" hidden>
+    <div class="confirm-dialog" role="dialog" aria-modal="true" aria-labelledby="exitConfirmTitle">
+      <h2 id="exitConfirmTitle">要離開題庫嗎？</h2>
+      <p>目前進度已保存。確定要離開這個網頁？</p>
+      <div class="confirm-actions">
+        <button class="btn secondary" id="stayButton" type="button">繼續使用</button>
+        <button class="btn danger" id="leaveButton" type="button">確定離開</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="config.js"></script>
+  <script src="questions.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
